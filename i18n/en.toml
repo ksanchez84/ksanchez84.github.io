@@ -398,3 +398,44 @@ other = "Service"
 other = "Paper"
 [news_category_talk]
 other = "Talk"
+
+# Talks & Media page
+[talks_kicker]
+other = "Science communication"
+
+[talks_intro]
+other = "Talks, keynotes, interviews, podcasts and media coverage about artificial intelligence, medical imaging and science, in English and Spanish."
+
+[talks_list_title]
+other = "Talks, interviews & media"
+
+[talk_type_talk]
+other = "Invited talk"
+[talk_type_keynote]
+other = "Keynote"
+[talk_type_panel]
+other = "Panel"
+[talk_type_interview]
+other = "Interview"
+[talk_type_podcast]
+other = "Podcast"
+[talk_type_press]
+other = "Press"
+[talk_type_webinar]
+other = "Webinar"
+[talk_type_ceremony]
+other = "Ceremony"
+
+[talk_link_youtube]
+other = "Watch on YouTube"
+[talk_link_event]
+other = "Event page"
+[talk_link_article]
+other = "Read article"
+[talk_link_listen]
+other = "Listen"
+
+[talk_lang_en]
+other = "In English"
+[talk_lang_es]
+other = "In Spanish"

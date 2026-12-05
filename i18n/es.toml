@@ -398,3 +398,44 @@ other = "Servicio"
 other = "Artículo"
 [news_category_talk]
 other = "Charla"
+
+# Página de Charlas y medios
+[talks_kicker]
+other = "Comunicación de la ciencia"
+
+[talks_intro]
+other = "Charlas, conferencias, entrevistas, pódcasts y apariciones en medios sobre inteligencia artificial, imágenes médicas y ciencia, en español e inglés."
+
+[talks_list_title]
+other = "Charlas, entrevistas y medios"
+
+[talk_type_talk]
+other = "Charla invitada"
+[talk_type_keynote]
+other = "Conferencia principal"
+[talk_type_panel]
+other = "Panel"
+[talk_type_interview]
+other = "Entrevista"
+[talk_type_podcast]
+other = "Pódcast"
+[talk_type_press]
+other = "Prensa"
+[talk_type_webinar]
+other = "Webinar"
+[talk_type_ceremony]
+other = "Ceremonia"
+
+[talk_link_youtube]
+other = "Ver en YouTube"
+[talk_link_event]
+other = "Página del evento"
+[talk_link_article]
+other = "Leer artículo"
+[talk_link_listen]
+other = "Escuchar"
+
+[talk_lang_en]
+other = "En inglés"
+[talk_lang_es]
+other = "En español"

@@ -1,14 +1,10 @@
 ---
-title: "Mujeres en Ciencia de Datos Colombia 2022"
-date: 2022-01-01
+title: "Women in Data Science Medellín 2021"
+date: 2021-09-25
+type_label: talk   # talk | keynote | panel | interview | podcast | press | webinar | ceremony
+talk_language: es   # language of the talk itself: en | es
+description: "Charla “Inteligencia artificial e imágenes médicas: desafíos y perspectivas”."
+link: "https://www.youtube.com/watch?v=QkI1yjof23s"
+link_kind: "youtube"   # youtube | event | article | listen
 youtube_id: "QkI1yjof23s"
-media_label: "Video de charla"
-communication_group: "talks"
 ---
-
-<iframe width="560" height="315"
-src="https://www.youtube.com/embed/QkI1yjof23s?si=LGVPOff1jJG6z2Em"
-title="Mujeres en Ciencia de Datos Colombia 2022"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen></iframe>

@@ -7,21 +7,21 @@ date = "2026-12-09"
 date_label = "DEC 2026"
 category = "talk"
 featured = true
-text = "Invited speaker at the [5th CV Workshop: AI at the Service of the Patient](https://lnkd.in/p/e-AYjwZV), Santiago, Chile."
+text = "Invited speaker at the [5th CV Workshop: AI at the Service of the Patient](https://lnkd.in/p/e-AYjwZV), Santiago, Chile, with the talk *Del algoritmo al paciente: hacia una IA clínicamente relevante* (From Algorithm to Patient: Towards Clinically Relevant AI)."
 
 [[news]]
 date = "2026-10-29"
 date_label = "OCT 2026"
 category = "talk"
 featured = true
-text = "Invited speaker at the [Engineering Week 2026](https://unab.edu.co/semana-de-ingenieria/) by UNAB, Colombia."
+text = "Invited speaker at the [Engineering Week 2026](https://unab.edu.co/semana-de-ingenieria/) by UNAB, Colombia, with the talk *IA en salud: desafíos y perspectivas* (AI in Healthcare: Challenges and Perspectives)."
 
 [[news]]
 date = "2026-10-28"
 date_label = "OCT 2026"
 category = "talk"
 featured = true
-text = "Invited speaker at the [10th Systems Engineering Congress UDI](https://www.udi.edu.co/congreso/decimo-ingenieria-de-sistemas.php), talk *AI in Healthcare: LATAM*."
+text = "Invited speaker at the [10th Systems Engineering Congress UDI](https://www.udi.edu.co/congreso/decimo-ingenieria-de-sistemas.php), talk *IA en salud: desafíos y perspectivas en América Latina* (AI in Healthcare: Challenges and Perspectives in Latin America)."
 
 [[news]]
 date = "2026-08-01"

@@ -1,14 +1,10 @@
 ---
-title: "Mujeres en IA con Voxel51"
+title: "Women in AI de Voxel51"
 date: 2025-11-13
+type_label: talk   # talk | keynote | panel | interview | podcast | press | webinar | ceremony
+talk_language: en   # language of the talk itself: en | es
+description: "Charla invitada “The Heart of Innovation: Women, AI, and the Future of Healthcare” (El corazón de la innovación: mujeres, IA y el futuro de la salud)."
+link: "https://www.youtube.com/watch?v=6YD9lad4cGw"
+link_kind: "youtube"   # youtube | event | article | listen
 youtube_id: "6YD9lad4cGw"
-media_label: "Conferencista invitada · Video"
-communication_group: "talks"
 ---
-
-<iframe width="560" height="315"
-src="https://www.youtube.com/embed/6YD9lad4cGw?si=I4NfcRF2mmGhyZm3"
-title="Mujeres en IA con Voxel51"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-allowfullscreen></iframe>

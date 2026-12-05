@@ -1,5 +1,5 @@
 +++
-title = "Speaking & Media"
+title = "Talks & Media"
 type = "service"
 weight = 2
 

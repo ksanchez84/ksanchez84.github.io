@@ -1,11 +1,9 @@
 ---
-title: "Innovation and Sustainability Week (FSFB)"
-date: 2026-09-03
+# TODO: Add a link (event page or recording) if one exists.
+title: "Innovation and Sustainability Week, Fundación Santa Fe de Bogotá"
+date: 2025-04-29
+type_label: keynote   # talk | keynote | panel | interview | podcast | press | webinar | ceremony
+talk_language: es   # language of the talk itself: en | es
+description: "Keynote speaker at the Innovation and Sustainability Week of the Fundación Santa Fe de Bogotá (FSFB), Colombia."
 thumbnail: "/images/FSFB.jpg"
-media_label: "Invited speaker"
-communication_group: "talks"
 ---
-
-<img src="/images/FSFB.jpg"
-     alt="Fundación Santa Fe de Bogotá Innovation and Sustainability Week"
-     style="width:100%; max-width:900px; display:block; margin:auto; border-radius:10px;">

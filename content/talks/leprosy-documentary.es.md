@@ -1,13 +1,10 @@
 ---
-title: "La enfermedad del exilio: Una historia de la lepra en Colombia"
+title: "La enfermedad del exilio: una historia de la lepra en Colombia"
 date: 2026-08-02
+type_label: podcast   # talk | keynote | panel | interview | podcast | press | webinar | ceremony
+talk_language: es   # language of the talk itself: en | es
+description: "Episodio de mi pódcast Relatos y Ciencia sobre la historia de la lepra en Colombia."
+link: "https://www.youtube.com/watch?v=EqFhGJEB9V4"
+link_kind: "listen"   # youtube | event | article | listen
 youtube_id: "EqFhGJEB9V4"
-media_label: "Pódcast de audio"
 ---
-
-<iframe width="560" height="315"
-src="https://www.youtube.com/embed/EqFhGJEB9V4"
-title="La enfermedad del exilio: Una historia de la lepra en Colombia"
-frameborder="0"
-allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-allowfullscreen></iframe>
