@@ -21,6 +21,14 @@
             {{ $lastYear = .year }}
           {{ end }}
           <article class="publication-item">
+            {{ $label := cond (eq $.Lang "es") (.image_label_es | default .image_label) .image_label }}
+            {{ if .image }}
+              <a class="publication-thumb" href="{{ .url }}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                <img src="{{ .image | relURL }}" alt="" loading="lazy">
+              </a>
+            {{ else }}
+              <div class="publication-thumb publication-thumb-text" aria-hidden="true"><span>{{ $label | default .year }}</span></div>
+            {{ end }}
             <div class="publication-main">
               <h3>
                 {{ if .url }}

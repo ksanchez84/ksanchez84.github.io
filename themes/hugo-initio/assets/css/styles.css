@@ -1235,7 +1235,7 @@ footer.entry-meta .meta-in {
 
 .publication-item {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: 170px minmax(0, 1fr) auto;
   gap: 25px;
   align-items: center;
   padding: 22px 4px;
@@ -2383,4 +2383,43 @@ header .social-buttons i {
 
 @media (max-width: 560px) {
   .pub-grid { grid-template-columns: 1fr; }
+}
+
+/* Publication list thumbnails */
+.publication-thumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 170px;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  padding: 6px;
+  border: 1px solid #e2e0e8;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.publication-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.publication-thumb-text {
+  padding: 12px;
+  border: 0;
+  background: linear-gradient(135deg, #6b5fb5, #9a8fd6);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .publication-item .publication-thumb {
+    width: 100%;
+    max-width: 320px;
+  }
 }
