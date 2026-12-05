@@ -3,6 +3,13 @@ type = "highlights"
 title = "News"
 
 [[news]]
+date = "2026-12-09"
+date_label = "DEC 2026"
+category = "talk"
+featured = true
+text = "Invited speaker at the [5th CV Workshop: AI at the Service of the Patient](https://lnkd.in/p/e-AYjwZV), Santiago, Chile."
+
+[[news]]
 date = "2026-10-29"
 date_label = "OCT 2026"
 category = "talk"
