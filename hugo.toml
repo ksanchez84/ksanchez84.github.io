@@ -76,7 +76,9 @@ theme = "hugo-initio"
     custom = true
 
 [params.google.analytics]
-    trackerID = "GA-000000000-0"
+    # Google Analytics 4 measurement ID (looks like "G-XXXXXXXXXX").
+    # Leave empty to disable. Only loaded on the published site, not with `hugo server`.
+    measurementID = "G-3C3759V4L3"
 
 [[params.social]]
 	title = "facebook"
