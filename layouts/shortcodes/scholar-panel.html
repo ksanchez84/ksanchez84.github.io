@@ -1,0 +1,35 @@
+{{- $s := site.Data.scholar -}}
+{{- $es := eq .Page.Language.Lang "es" -}}
+{{- $years := slice -}}
+{{- range $k, $v := $s.years }}{{ $years = $years | append (int $k) }}{{ end -}}
+{{- $years = sort $years -}}
+{{- $max := 1 -}}
+{{- range $s.years }}{{ if gt . $max }}{{ $max = . }}{{ end }}{{ end -}}
+{{- $last := index (last 1 $years) 0 -}}
+{{- $date := time.AsTime $s.updated -}}
+{{- $chartLabel := cond $es "Citas por año" "Citations per year" -}}
+<section class="scholar-panel" aria-labelledby="scholar-panel-title">
+  <div class="scholar-panel-main">
+    <h2 id="scholar-panel-title">{{ cond $es "Perfil de Google Scholar" "Google Scholar profile" }}</h2>
+    <p>{{ cond $es "Publicaciones, citas y coautores." "Papers, citations and co-authors." }}</p>
+    <div class="scholar-stats">
+      <div class="scholar-stat"><b>{{ lang.FormatNumberCustom 0 $s.citations }}</b><span>{{ cond $es "Citas" "Citations" }}</span></div>
+      <div class="scholar-stat"><b>{{ $s.h_index }}</b><span>h-index</span></div>
+      <div class="scholar-stat"><b>{{ $s.i10_index }}</b><span>i10-index</span></div>
+    </div>
+    <p class="scholar-note">{{ if $es }}Actualizado a {{ index (slice "enero" "febrero" "marzo" "abril" "mayo" "junio" "julio" "agosto" "septiembre" "octubre" "noviembre" "diciembre") (sub $date.Month 1) }} de {{ $date.Year }}.{{ else }}As of {{ $date.Format "January 2006" }}.{{ end }}</p>
+    <a class="scholar-btn" href="{{ $s.profile }}" target="_blank" rel="noopener">{{ cond $es "Ver Google Scholar" "Open Google Scholar" }} <span aria-hidden="true">&rarr;</span></a>
+  </div>
+  <figure class="scholar-chart">
+    <figcaption>{{ $chartLabel }}</figcaption>
+    <div class="scholar-plot" role="img" aria-label="{{ $chartLabel }}: {{ range $i, $y := $years }}{{ if $i }}, {{ end }}{{ $y }}: {{ index $s.years (string $y) }}{{ end }}">
+      {{- range $years }}
+      {{- $v := index $s.years (string .) }}
+      <div class="scholar-col{{ if eq . $last }} is-partial{{ end }}"{{ if eq . $last }} title="{{ cond $es "Año en curso" "Year in progress" }}"{{ end }}>
+        <div class="scholar-bar" style="height: {{ printf "%.1f" (mul 100 (div (float $v) $max)) }}%"><span>{{ $v }}</span></div>
+      </div>
+      {{- end }}
+    </div>
+    <div class="scholar-years" aria-hidden="true">{{ range $years }}<span>{{ . }}</span>{{ end }}</div>
+  </figure>
+</section>

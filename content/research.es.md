@@ -11,6 +11,8 @@ weight = 20
   <p class="page-lead">Desarrollo métodos de visión por computador e IA multimodal para aplicaciones científicas y de salud, con un enfoque en extraer información significativa de datos visuales complejos y transformarla en resultados confiables, interpretables y útiles.</p>
 </div>
 
+{{< scholar-panel >}}
+
 <section class="research-areas" aria-labelledby="research-directions-title">
   <h2 id="research-directions-title" class="profile-section-title">Líneas de investigación</h2>
   <div class="research-area-grid">

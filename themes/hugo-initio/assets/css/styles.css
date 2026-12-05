@@ -1037,6 +1037,164 @@ footer.entry-meta .meta-in {
   text-decoration: none;
 }
 
+/* Google Scholar panel (research page) */
+.scholar-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin: 0 0 70px;
+  padding: 34px;
+  border: 1px solid #e2e0e8;
+  border-radius: 10px;
+  background: #f4f2fa;
+}
+
+.scholar-panel-main {
+  display: flex;
+  flex: 1 1 280px;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.scholar-panel-main h2 {
+  margin: 0 0 4px;
+  color: #222;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.scholar-panel-main > p {
+  margin: 0;
+  color: #666;
+  font-size: 16px;
+}
+
+.scholar-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 36px;
+  margin-top: 20px;
+}
+
+.scholar-stat b {
+  display: block;
+  color: #2d2d2d;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.scholar-stat span {
+  color: #777;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.scholar-panel-main .scholar-note {
+  margin-top: 12px;
+  color: #888;
+  font-size: 13px;
+}
+
+.profile-page a.scholar-btn {
+  margin-top: 22px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: #6b5fb5;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.profile-page a.scholar-btn:hover {
+  background: #897acb;
+  color: #fff;
+}
+
+.scholar-chart {
+  flex: 1 1 380px;
+  max-width: 520px;
+  margin: 0;
+  padding: 20px 22px 14px;
+  border: 1px solid #e2e0e8;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.scholar-chart figcaption {
+  margin-bottom: 10px;
+  color: #6b5fb5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.scholar-plot,
+.scholar-years {
+  display: flex;
+  gap: 8px;
+}
+
+.scholar-plot {
+  align-items: flex-end;
+  height: 170px;
+  padding-top: 22px;
+  border-bottom: 1px solid #e2e0e8;
+}
+
+.scholar-col {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100%;
+}
+
+.scholar-bar span {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-bottom: 4px;
+  color: #555;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.scholar-bar {
+  position: relative;
+  width: 100%;
+  max-width: 34px;
+  min-height: 2px;
+  border-radius: 4px 4px 0 0;
+  background: #6b5fb5;
+}
+
+.scholar-col.is-partial .scholar-bar {
+  background: repeating-linear-gradient(135deg, #b3aadd 0 5px, #9d92d4 5px 10px);
+}
+
+.scholar-years span {
+  flex: 1;
+  padding-top: 6px;
+  color: #888;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .scholar-panel { padding: 22px; }
+  .scholar-plot, .scholar-years { gap: 4px; }
+  .scholar-years span { font-size: 10px; }
+}
+
 .profile-page-cta {
   text-align: center;
   font-size: 17px;

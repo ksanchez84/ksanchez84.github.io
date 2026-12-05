@@ -11,6 +11,8 @@ weight = 20
   <p class="page-lead">I develop computer vision and multimodal AI methods for scientific and healthcare applications, with a focus on extracting meaningful information from complex visual data and translating it into reliable, interpretable, and useful outputs.</p>
 </div>
 
+{{< scholar-panel >}}
+
 <section class="research-areas" aria-labelledby="research-directions-title">
   <h2 id="research-directions-title" class="profile-section-title">Research directions</h2>
   <div class="research-area-grid">
