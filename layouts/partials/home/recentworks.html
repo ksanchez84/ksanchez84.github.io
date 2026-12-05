@@ -1,0 +1,31 @@
+{{- /* Selected publications on the home page. Data: content/home/recentworks/data.json */ -}}
+{{- $data := .Resources.GetMatch .Params.file | transform.Unmarshal -}}
+{{- $labels := dict
+    "Paper" (i18n "resource_paper")
+    "Code" (i18n "resource_code")
+    "Dataset" (i18n "resource_dataset")
+    "Website" (i18n "resource_website")
+    "Project" (i18n "resource_project")
+    "Code & Data" (i18n "resource_code_data")
+-}}
+<div class="col-xs-12">
+  <div class="pub-grid">
+    {{- range $data }}
+    <article class="pub-card">
+      <a class="pub-thumb" href="{{ .url }}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+        <img src="{{ .image | relURL }}" alt="" loading="lazy">
+      </a>
+      <div class="pub-body">
+        <span class="pub-tag">{{ .tag }}</span>
+        <h3><a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a></h3>
+        <p class="pub-authors">{{ replaceRE `(K S[aá]nchez)` `<b>$1</b>` .authors | safeHTML }}</p>
+        <p class="pub-links">
+          {{- range .links }}
+          <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ index $labels .name | default .name }}</a>
+          {{- end }}
+        </p>
+      </div>
+    </article>
+    {{- end }}
+  </div>
+</div>

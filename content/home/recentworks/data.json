@@ -1,128 +1,68 @@
 [
-    {
-        "id": 0,
-        "name": "CURE: Curriculum-guided Multi-task Training for Reliable Anatomy Grounded Report Generation",
-        "journal": "CVPR, 2026",
-        "image": "images/cure.png",
-        "url": "#",
-        "items": [
-            {
-                "name": "Paper",
-                "url": "https://arxiv.org/pdf/2601.15408"
-            },
-            {
-                "name": "Code",
-                "url": "https://github.com/PabloMessina/CURE"
-            },
-            {
-                "name": "Website",
-                "url": "https://pablomessina.github.io/cure-project-page/"
-            }
-        ]
-    },
-    {
-        "id": 4,
-        "name": "Automated chronic wounds medical assessment and tracking framework based on deep learning",
-        "journal": "Computers in Biology and Medicine, 2023",
-        "image": "images/chronic-wounds-segmentation.jpg",
-        "url": "#",
-        "items": [
-            {
-                "name": "Paper",
-                "url": "https://www.sciencedirect.com/science/article/pii/S0010482523008004"
-            },
-            {
-                "name": "Code",
-                "url": "#"
-            },
-            {
-                "name": "BibTeX",
-                "url": "#"
-            }
-        ]
-    },
-    {
-        "id": 5,
-        "name": "Mask-Guided Data Augmentation for Multiparametric MRI Generation with a Rare Hepatocellular Carcinoma",
-        "journal": "IEEE ISBI, 2023",
-        "image": "images/mri.png",
-        "url": "#",
-        "items": [
-            {
-                "name": "Paper",
-                "url": "https://ieeexplore-ieee-org/document/10230758"
-            },
-            {
-                "name": "Code",
-                "url": "#"
-            },
-            {
-                "name": "BibTeX",
-                "url": "#"
-            }
-        ]
-    },
-    {
-        "id": 6,
-        "name": "CX-DaGAN: Domain adaptation for pneumonia diagnosis on a small chest X-ray dataset",
-        "journal": "IEEE Transactions on Medical Imaging, 2022",
-        "image": "images/cxdagan.png",
-        "url": "#",
-        "items": [
-            {
-                "name": "Paper",
-                "url": "https://ieeexplore-ieee-org/document/9793621"
-            },
-            {
-                "name": "Code",
-                "url": "#"
-            },
-            {
-                "name": "BibTeX",
-                "url": "#"
-            }
-        ]
-    },
-    {
-        "id": 7,
-        "name": "BILSK: A Bilinear Convolutional Neural Network Approach for Skin Lesion Classification",
-        "journal": "CMPB Update, 2021",
-        "image": "images/bilsk.jpg",
-        "url": "#",
-        "items": [
-            {
-                "name": "Paper",
-                "url": "https://www.sciencedirect.com/science/article/pii/S2666990021000355"
-            },
-            {
-                "name": "Code",
-                "url": "#"
-            },
-            {
-                "name": "BibTeX",
-                "url": "#"
-            }
-        ]
-    },
-    {
-        "id": 8,
-        "name": "Accurate DL-based Gastrointestinal Disease Classification via Transfer Learning Strategy",
-        "journal": "STSIVA, 2021",
-        "image": "images/kvasir.gif",
-        "url": "#",
-        "items": [
-            {
-                "name": "Paper",
-                "url": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9591995"
-            },
-            {
-                "name": "Code",
-                "url": "#"
-            },
-            {
-                "name": "BibTeX",
-                "url": "#"
-            }
-        ]
-    }
+  {
+    "title": "CURE: Curriculum-guided Multi-task Training for Reliable Anatomy Grounded Report Generation",
+    "tag": "CVPR 2026 · Oral",
+    "authors": "P Messina, A Villa, JL Alcázar, K Sanchez, C Hinojosa, D Parra, Á Soto, B Ghanem",
+    "image": "images/pubs/cure.jpg",
+    "url": "https://arxiv.org/abs/2601.15408",
+    "links": [
+      {"name": "Paper", "url": "https://arxiv.org/abs/2601.15408"},
+      {"name": "Code", "url": "https://github.com/PabloMessina/CURE"},
+      {"name": "Project", "url": "https://pablomessina.github.io/cure-project-page/"}
+    ]
+  },
+  {
+    "title": "LUTSeg: A Longitudinal Multi-Expert Dataset for Ulcer Tissue Segmentation",
+    "tag": "ISIC @ MICCAI 2026",
+    "authors": "K Sanchez, C Hinojosa, AA Ávila, AC Riano-Rojas, DH Romero, JC Páez, M Llinás, B Ghanem",
+    "image": "images/pubs/lutseg.jpg",
+    "url": "https://arxiv.org/abs/2608.25866",
+    "links": [
+      {"name": "Paper", "url": "https://arxiv.org/abs/2608.25866"},
+      {"name": "Code & Data", "url": "https://github.com/carlosh93/TiSage"}
+    ]
+  },
+  {
+    "title": "Multimodal Safety Evaluation in Generative Agent Social Simulations",
+    "tag": "ACL 2026",
+    "authors": "AAV Gonzalez, C Hinojosa, K Sanchez, HB Hamid, D Kim, B Ghanem",
+    "image": "images/pubs/agents.jpg",
+    "url": "https://arxiv.org/abs/2510.07709",
+    "links": [
+      {"name": "Paper", "url": "https://arxiv.org/abs/2510.07709"},
+      {"name": "Code", "url": "https://github.com/AdonaiVera/X-CASE"},
+      {"name": "Project", "url": "https://adonaivera.github.io/X-CASE/"}
+    ]
+  },
+  {
+    "title": "Automated Chronic Wounds Medical Assessment and Tracking Framework Based on Deep Learning",
+    "tag": "Computers in Biology and Medicine 2023",
+    "authors": "B Monroy, K Sanchez, P Arguello, J Estupiñán, J Bacca, CV Correa, et al.",
+    "image": "images/pubs/chronic-wounds-segmentation.jpg",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0010482523008004",
+    "links": [
+      {"name": "Paper", "url": "https://www.sciencedirect.com/science/article/pii/S0010482523008004"},
+      {"name": "Code", "url": "https://github.com/simatec-uis/CO2Dnet"}
+    ]
+  },
+  {
+    "title": "Mask-Guided Data Augmentation for Multiparametric MRI Generation with a Rare Hepatocellular Carcinoma",
+    "tag": "IEEE ISBI 2023",
+    "authors": "K Sanchez, C Hinojosa, K Arias, H Arguello, D Kouamé, O Meyrignac, et al.",
+    "image": "images/pubs/mri.jpg",
+    "url": "https://ieeexplore.ieee.org/document/10230758",
+    "links": [
+      {"name": "Paper", "url": "https://ieeexplore.ieee.org/document/10230758"}
+    ]
+  },
+  {
+    "title": "CX-DaGAN: Domain Adaptation for Pneumonia Diagnosis on a Small Chest X-Ray Dataset",
+    "tag": "IEEE TMI 2022",
+    "authors": "K Sanchez, C Hinojosa, H Arguello, D Kouamé, O Meyrignac, A Basarab",
+    "image": "images/pubs/cxdagan.jpg",
+    "url": "https://ieeexplore.ieee.org/document/9793621",
+    "links": [
+      {"name": "Paper", "url": "https://ieeexplore.ieee.org/document/9793621"}
+    ]
+  }
 ]

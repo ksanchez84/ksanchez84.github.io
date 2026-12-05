@@ -34,7 +34,7 @@
   {
     "year": 2026,
     "title": "CURE: Curriculum-guided Multi-task Training for Reliable Anatomy Grounded Report Generation",
-    "authors": "P Messina, A Villa, JL Alcázar, K Sánchez, C Hinojosa, D Parra, Á Soto, B Ghanem",
+    "authors": "P Messina, A Villa, JL Alcázar, K Sanchez, C Hinojosa, D Parra, Á Soto, B Ghanem",
     "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) · Oral",
     "url": "https://arxiv.org/abs/2601.15408",
     "resources": [{"name": "Paper", "url": "https://arxiv.org/abs/2601.15408"}, {"name": "Code", "url": "https://github.com/PabloMessina/CURE"}, {"name": "Project", "url": "https://pablomessina.github.io/cure-project-page/"}]
@@ -154,7 +154,7 @@
   {
     "year": 2021,
     "title": "Classification of Cocoa Beans Based on Their Level of Fermentation Using Spectral Information",
-    "authors": "K Sánchez, J Bacca, L Arévalo-Sánchez, H Arguello, S Castillo",
+    "authors": "K Sanchez, J Bacca, L Arévalo-Sánchez, H Arguello, S Castillo",
     "venue": "TecnoLógicas 24(50), 172–188",
     "url": "https://doi.org/10.22430/22565337.1654",
     "resources": [{"name": "Paper", "url": "https://doi.org/10.22430/22565337.1654"}]
@@ -218,7 +218,7 @@
   {
     "year": 2018,
     "title": "Multi-Resolution Coded Apertures Based on Side Information for Single-Pixel Spectral Reconstruction",
-    "authors": "H Garcia, CV Correa, K Sánchez, E Vargas, H Arguello",
+    "authors": "H Garcia, CV Correa, K Sanchez, E Vargas, H Arguello",
     "venue": "26th European Signal Processing Conference (EUSIPCO), 2215–2219",
     "url": "https://doi.org/10.23919/EUSIPCO.2018.8553602",
     "resources": [{"name": "Paper", "url": "https://doi.org/10.23919/EUSIPCO.2018.8553602"}]
@@ -234,7 +234,7 @@
   {
     "year": 2018,
     "title": "Determination of the Production Profile of Incinerable Waste for the City of Bucaramanga and Its Energy Capacity",
-    "authors": "MA Gómez-Martínez, K Sánchez, C Díaz, VJ Gutiérrez-Martínez, et al.",
+    "authors": "MA Gómez-Martínez, K Sanchez, C Díaz, VJ Gutiérrez-Martínez, et al.",
     "venue": "XXXI International Summer Meeting on Power and Industrial Applications",
     "url": "https://doi.org/10.1109/RVPAI.2018.8469933",
     "resources": [{"name": "Paper", "url": "https://doi.org/10.1109/RVPAI.2018.8469933"}]
