@@ -7,21 +7,21 @@ date = "2026-12-09"
 date_label = "DIC 2026"
 category = "talk"
 featured = true
-text = "Conferencista invitada en el [V Workshop de CV: IA al Servicio del Paciente](https://deepcvl.ai/es/news/v-workshop-2026/), Santiago de Chile, con la charla *Del algoritmo al paciente: hacia una IA clínicamente relevante*."
+text = "Conferencista invitada en el [V Workshop de CV: IA al Servicio del Paciente](https://deepcvl.ai/es/news/v-workshop-2026/), Santiago de Chile.\\\nCharla: *Del algoritmo al paciente: hacia una IA clínicamente relevante*."
 
 [[news]]
 date = "2026-10-29"
 date_label = "OCT 2026"
 category = "talk"
 featured = true
-text = "Conferencista invitada a la [Semana de la Ingeniería 2026](https://unab.edu.co/semana-de-ingenieria/) por la UNAB, Colombia, con la charla *IA en salud: desafíos y perspectivas*."
+text = "Conferencista invitada a la [Semana de la Ingeniería 2026](https://unab.edu.co/semana-de-ingenieria/) por la UNAB, Colombia.\\\nCharla: *IA en salud: desafíos y perspectivas*."
 
 [[news]]
 date = "2026-10-28"
 date_label = "OCT 2026"
 category = "talk"
 featured = true
-text = "Conferencista invitada al [10.º Congreso de Ingeniería de Sistemas UDI](https://www.udi.edu.co/congreso/decimo-ingenieria-de-sistemas.php), charla *IA en salud: desafíos y perspectivas en América Latina*."
+text = "Conferencista invitada al [10.º Congreso de Ingeniería de Sistemas UDI](https://www.udi.edu.co/congreso/decimo-ingenieria-de-sistemas.php).\\\nCharla: *IA en salud: desafíos y perspectivas en América Latina*."
 
 [[news]]
 date = "2026-08-01"
