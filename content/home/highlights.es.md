@@ -7,7 +7,7 @@ date = "2026-12-09"
 date_label = "DIC 2026"
 category = "talk"
 featured = true
-text = "Conferencista invitada en el [V Workshop de CV: IA al Servicio del Paciente](https://lnkd.in/p/e-AYjwZV), Santiago de Chile, con la charla *Del algoritmo al paciente: hacia una IA clínicamente relevante*."
+text = "Conferencista invitada en el [V Workshop de CV: IA al Servicio del Paciente](https://deepcvl.ai/es/news/v-workshop-2026/), Santiago de Chile, con la charla *Del algoritmo al paciente: hacia una IA clínicamente relevante*."
 
 [[news]]
 date = "2026-10-29"
