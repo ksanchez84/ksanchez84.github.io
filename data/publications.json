@@ -41,7 +41,7 @@
     "authors": "S González, K Sanchez, JM Saavedra, M Pizarro, B Ghanem",
     "venue": "MedAGI at MICCAI 2026 · Preprint",
     "url": "https://arxiv.org/abs/2608.24364",
-    "resources": [{"name": "Paper", "url": "https://arxiv.org/abs/2608.24364"}],
+    "resources": [{"name": "Paper", "url": "https://arxiv.org/abs/2608.24364"}, {"name": "Project", "url": "https://deepcvl.ai/BMIM.html"}],
     "image": "images/pubs/thumbs/b-mim.jpg"
   },
   {
