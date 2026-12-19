@@ -1,8 +1,8 @@
 # Google Scholar metrics (https://scholar.google.com/citations?user=k7sOz3kAAAAJ)
 # To update: copy the numbers from the Scholar profile and change `updated`.
 profile = "https://scholar.google.com/citations?user=k7sOz3kAAAAJ&hl=en"
-updated = "2026-12-04"
-citations = 452
+updated = "2026-12-19"
+citations = 462
 h_index = 11
 i10_index = 14
 
@@ -11,8 +11,8 @@ i10_index = 14
 2019 = 7
 2020 = 4
 2021 = 17
-2022 = 34
+2022 = 35
 2023 = 41
 2024 = 81
-2025 = 138
-2026 = 126
+2025 = 139
+2026 = 135
