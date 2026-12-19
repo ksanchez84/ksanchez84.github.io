@@ -3,6 +3,13 @@ type = "highlights"
 title = "Noticias"
 
 [[news]]
+date = "2026-12-19"
+date_label = "DIC 2026"
+category = "paper"
+featured = true
+text = "Nuestro artículo [*Advancing Video-Text Pretraining with Multi-View Captions*](https://arxiv.org/abs/2609.35090) fue aceptado en ICLR 2027."
+
+[[news]]
 date = "2026-12-09"
 date_label = "DIC 2026"
 category = "talk"

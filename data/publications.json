@@ -1,6 +1,15 @@
 [
   {
     "year": 2026,
+    "title": "MAGFIND-CXR: A Multi-Task VLM for Multi-View Grounding of Findings and Anatomy in Chest X-rays",
+    "authors": "P Messina, A Villa, K Sanchez, JL Alcázar, C Hinojosa, C Besa, D Parra, A Soto, B Ghanem",
+    "venue": "Preprint · arXiv:2612.10040",
+    "url": "https://arxiv.org/abs/2612.10040",
+    "resources": [{"name": "Paper", "url": "https://arxiv.org/abs/2612.10040"}, {"name": "Project", "url": "https://pablomessina.github.io/magfind-cxr-project-page"}],
+    "image": "images/pubs/thumbs/magfind-cxr.jpg"
+  },
+  {
+    "year": 2026,
     "title": "A Closed-Form Temporal Readout for Surgical Triplet Recognition",
     "authors": "L Abdi, A Valiuddin, FM Thoker, K Sanchez, B Ghanem, F van der Sommen",
     "venue": "Preprint · arXiv:2611.28240",
@@ -9,10 +18,10 @@
     "image": "images/pubs/thumbs/surgical-triplet-readout.jpg"
   },
   {
-    "year": 2026,
+    "year": 2027,
     "title": "Advancing Video-Text Pretraining with Multi-View Captions",
     "authors": "FM Thoker, R Vandeghen, K Sanchez, M Van Droogenbroeck, B Ghanem",
-    "venue": "Preprint · arXiv:2609.35090",
+    "venue": "International Conference on Learning Representations (ICLR)",
     "url": "https://arxiv.org/abs/2609.35090",
     "resources": [{"name": "Paper", "url": "https://arxiv.org/abs/2609.35090"}, {"name": "Project", "url": "https://rvandeghen.github.io/mvc/"}],
     "image": "images/pubs/thumbs/multi-view-captions.jpg"

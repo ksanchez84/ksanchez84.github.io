@@ -3,6 +3,13 @@ type = "highlights"
 title = "News"
 
 [[news]]
+date = "2026-12-19"
+date_label = "DEC 2026"
+category = "paper"
+featured = true
+text = "Our paper [*Advancing Video-Text Pretraining with Multi-View Captions*](https://arxiv.org/abs/2609.35090) was accepted at ICLR 2027."
+
+[[news]]
 date = "2026-12-09"
 date_label = "DEC 2026"
 category = "talk"
